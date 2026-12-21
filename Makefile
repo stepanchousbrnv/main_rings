@@ -2,7 +2,7 @@
 CXX = g++
 CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -pthread
 TARGET = ring
-SOURCE = ring1\.cpp
+SOURCE = ring1.cpp
 
 all: $(TARGET)
 
